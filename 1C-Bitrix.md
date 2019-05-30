@@ -13,10 +13,11 @@ AddEventHandler('main', 'OnEndBufferContent', 'convertToWebP');
 
 function convertToWebP(&$content)
 {
+    // корень сайта
     $rootDir = $_SERVER['DOCUMENT_ROOT'];
-
+    // инициализация
     $converter = new WebPParseAndConvert($content, $rootDir);
-
+    // конвертирование изображений и замена в $content адресов на webp версии
     $content = $converter->execute();
 }
 ```
