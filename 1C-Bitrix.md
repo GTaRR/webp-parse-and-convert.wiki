@@ -14,10 +14,7 @@ function convertToWebP(&$content)
 {
     $rootDir = $_SERVER['DOCUMENT_ROOT'];
 
-    $converter = new WebPParseAndConvert(
-        $content,  // HTML страницы
-        $rootDir,  // корень сайта
-    );
+    $converter = new WebPParseAndConvert($content, $rootDir);
 
     $content = $converter->execute();
 }
