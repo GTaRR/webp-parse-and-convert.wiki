@@ -30,4 +30,3 @@ function convertToWebP(&$content)
     $content = $converter->execute();
 }
 ```
-При ошибке `PNG file skipped. GD is configured not to convert PNGs` необходимо отключить обработку PNG изображений, для этого нужно в аргумент `$options` передать массив обрабатываемых форматов
