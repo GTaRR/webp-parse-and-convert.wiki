@@ -4,7 +4,7 @@
 ```php
 require $_SERVER['DOCUMENT_ROOT'].'/vendor/autoload.php';
 ```
-Добавляем обработчик события **OnEndBufferContent**
+и добавляем обработчик события **OnEndBufferContent**
 ```php
 use WebPParseAndConvert\WebPParseAndConvert;
 
