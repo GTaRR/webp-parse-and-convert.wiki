@@ -18,9 +18,8 @@ function convertToWebP(&$content)
     ];
 
     $converter = new WebPParseAndConvert(
-        $content,  // контент страницы
-        $rootDir,  // корень сайта
-        $options // необязательные параметры
+        $content,  // HTML страницы
+        $rootDir   // корень сайта
     );
 
     $content = $converter->execute();
