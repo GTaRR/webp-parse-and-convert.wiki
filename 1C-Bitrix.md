@@ -13,9 +13,6 @@ AddEventHandler('main', 'OnEndBufferContent', 'convertToWebP');
 function convertToWebP(&$content)
 {
     $rootDir = $_SERVER['DOCUMENT_ROOT'];
-    $options = [
-        "formats" => ['.jpg', '.jpeg', /*.png*/]
-    ];
 
     $converter = new WebPParseAndConvert(
         $content,  // HTML страницы
