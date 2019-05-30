@@ -1,6 +1,6 @@
 # Использование в 1С-Битрикс
 
-В файле **init.php**, который находится по адресу **/bitrix/php_interface/init.php** или **/local/php_interface/init.php** подключаем файл автозагрузки composer'a 
+В файле **init.php**, который находится по адресу **/bitrix/php_interface/init.php** или **/local/php_interface/init.php**, подключаем файл автозагрузки composer'a 
 ```php
 require $_SERVER['DOCUMENT_ROOT'].'/vendor/autoload.php';
 ```
