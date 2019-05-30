@@ -1,10 +1,10 @@
 # Использование в 1С-Битрикс
 
-В файле `init.php`, который находится по адресу **/bitrix/php_interface/init.php** или **/local/php_interface/init.php**, подключаем файл автозагрузки composer'a 
+В файле `init.php`, который находится по адресу `/bitrix/php_interface/init.php` или `/local/php_interface/init.php`, подключаем файл автозагрузки composer'a 
 ```php
 require $_SERVER['DOCUMENT_ROOT'].'/vendor/autoload.php';
 ```
-и добавляем обработчик события **OnEndBufferContent**
+и добавляем обработчик события `OnEndBufferContent`
 ```php
 use WebPParseAndConvert\WebPParseAndConvert;
 
@@ -30,4 +30,4 @@ function convertToWebP(&$content)
     $content = $converter->execute();
 }
 ```
-При ошибке **PNG file skipped. GD is configured not to convert PNGs** необходимо отключить обработку png изображений, для этого нужно в аргумент **$options** передать массив обрабатываемых форматов
+При ошибке `PNG file skipped. GD is configured not to convert PNGs` необходимо отключить обработку png изображений, для этого нужно в аргумент **$options** передать массив обрабатываемых форматов
