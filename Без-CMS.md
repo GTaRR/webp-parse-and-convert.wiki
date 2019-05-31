@@ -20,6 +20,6 @@ $converter = new WebPParseAndConvert($content, $rootDir);
 
 $content = $converter->execute();
 
-// выводим контент
+// выводим итоговый HTML
 echo $content;
 ```
