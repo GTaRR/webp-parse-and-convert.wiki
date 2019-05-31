@@ -21,3 +21,4 @@ $content = $converter->execute();
 
 $modx->Event->output($content);
 ```
+5. Сохраняем плагин
