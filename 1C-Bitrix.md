@@ -1,6 +1,6 @@
 # Использование в 1С-Битрикс
-
-В файле `init.php`, который находится по адресу `/bitrix/php_interface/init.php` или `/local/php_interface/init.php`, 
+1. Проверяем включены ли GD и Imagick на сервере. На GD старых версий работает конвертирование только для jpg.
+2. В файле `init.php`, который находится по адресу `/bitrix/php_interface/init.php` или `/local/php_interface/init.php`, 
 ```php
 // подключаем файл автозагрузки composer'a 
 require $_SERVER['DOCUMENT_ROOT'].'/vendor/autoload.php';
