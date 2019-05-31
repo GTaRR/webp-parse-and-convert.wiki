@@ -1,4 +1,10 @@
-# Использование библиотеки для разных случаев
-* [1С-Битрикс](https://github.com/GTaRR/WebPParseAndConvert/wiki/1C-Bitrix)
-* [ModX](https://github.com/GTaRR/WebPParseAndConvert/wiki/ModX)
-* [Без CMS](https://github.com/GTaRR/WebPParseAndConvert/wiki/%D0%91%D0%B5%D0%B7-CMS)
+Суть способа конвертирования изображений в формат webp таким образом заключается в обработке буфера страницы перед рендерингом.
+ 
+В большинстве CMS есть событие, которое срабатывает перед отдачей итогового HTML страницы в браузер, и есть возможность к нему привязаться и внести правки в этот HTML.
+
+Данная библиотека делает парсинг передаваемого в неё HTML. Найденные изображения конвертируются при помощи библиотеки [rosell-dk/webp-convert](https://packagist.org/packages/rosell-dk/webp-convert) в формат webp и сохраняются рядом с исходным изображением с тем же именем, но с .webp на конце. После этого в HTML заменяется исходный адрес изображения на адрес конвертированного webp изображения.  
+Если webp версия изображения уже есть, то просто заменяется адрес без конвертирования.
+# Примеры использования библиотеки
+* [в 1С-Битрикс](https://github.com/GTaRR/WebPParseAndConvert/wiki/1C-Bitrix)
+* [в ModX](https://github.com/GTaRR/WebPParseAndConvert/wiki/ModX)
+* [без CMS](https://github.com/GTaRR/WebPParseAndConvert/wiki/%D0%91%D0%B5%D0%B7-CMS)
