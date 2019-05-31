@@ -11,7 +11,6 @@ use WebPParseAndConvert\WebPParseAndConvert;
 
 $content = $modx->Event->params['documentOutput'];     
 //$content = &$modx->resource->_output; //Для ModX Revolution раскомментируйте эту строку и первую.
-
 $rootDir = $modx->config['base_path']; // корень сайта
 
 // инициализация
