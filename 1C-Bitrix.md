@@ -16,9 +16,7 @@ AddEventHandler('main', 'OnEndBufferContent', 'convertToWebP');
 
 function convertToWebP(&$content)
 {
-    // инициализация
     $converter = new WebPParseAndConvert($content, $rootDir);
-    // конвертирование изображений и замена в $content адресов на webp версии
     $content = $converter->execute();
 }
 ```
