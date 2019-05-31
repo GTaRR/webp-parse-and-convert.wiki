@@ -16,9 +16,12 @@ require $rootDir . '/vendor/autoload.php';
 
 use WebPParseAndConvert\WebPParseAndConvert;
 
+// инициализация
 $converter = new WebPParseAndConvert($content, $rootDir);  
 
+// поиск и конвертирование изображений
 $content = $converter->execute();
 
+// выводим контент
 echo $content;
 ```
