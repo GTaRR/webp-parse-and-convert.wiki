@@ -8,7 +8,6 @@ $rootDir = $_SERVER['DOCUMENT_ROOT'];
 // подключаем файл автозагрузки composer'a 
 require $rootDir . '/vendor/autoload.php';
 
-// подключаем библиотеку
 use WebPParseAndConvert\WebPParseAndConvert;
 
 // добавляем обработчик события `OnEndBufferContent`
