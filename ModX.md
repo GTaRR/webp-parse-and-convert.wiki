@@ -1,1 +1,23 @@
 # Использование в ModX
+1. Проверяем включены ли `GD` и `Imagick` на сервере. На GD старых версий работает конвертирование только для jpg.
+2. Устанавливаем библиотеку через composer или без него.
+3. Создаём плагин WebP, привязываем к событию `OnWebPagePrerender`.
+4. Вставляем следующий код:
+```php
+//<?php
+require $modx->config['base_path'].'vendor/autoload.php';
+
+use WebPParseAndConvert\WebPParseAndConvert;
+
+$content = $modx->Event->params['documentOutput'];     
+//$content = &$modx->resource->_output; //Для ModX Revolution раскомментируйте эту строку и первую.
+
+// корень сайта
+$rootDir = $modx->config['base_path'];
+// инициализация
+$converter = new WebPParseAndConvert($content, $rootDir);
+// конвертирование изображений и замена в $content адресов на webp версии
+$content = $converter->execute();
+
+$modx->Event->output($content);
+```
