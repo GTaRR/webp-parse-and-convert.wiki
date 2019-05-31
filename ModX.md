@@ -12,8 +12,8 @@ use WebPParseAndConvert\WebPParseAndConvert;
 $content = $modx->Event->params['documentOutput'];     
 //$content = &$modx->resource->_output; //Для ModX Revolution раскомментируйте эту строку и первую.
 
-// корень сайта
-$rootDir = $modx->config['base_path'];
+$rootDir = $modx->config['base_path']; // корень сайта
+
 // инициализация
 $converter = new WebPParseAndConvert($content, $rootDir);
 // конвертирование изображений и замена в $content адресов на webp версии
