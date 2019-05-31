@@ -3,11 +3,8 @@
 2. Устанавливаем библиотеку через composer или без него.
 3. В файле `init.php`, который находится по адресу `/bitrix/php_interface/init.php` или `/local/php_interface/init.php`
 ```php
-// корень сайта
-$rootDir = $_SERVER['DOCUMENT_ROOT'];
-
 // подключаем файл автозагрузки composer'a 
-require $rootDir . '/vendor/autoload.php';
+require $_SERVER['DOCUMENT_ROOT'] . '/vendor/autoload.php';
 
 use WebPParseAndConvert\WebPParseAndConvert;
 
@@ -16,6 +13,8 @@ AddEventHandler('main', 'OnEndBufferContent', 'convertToWebP');
 
 function convertToWebP(&$content)
 {
+    // корень сайта
+    $rootDir = $_SERVER['DOCUMENT_ROOT'];
     $converter = new WebPParseAndConvert($content, $rootDir);
     $content = $converter->execute();
 }
