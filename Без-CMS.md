@@ -13,11 +13,7 @@ require $rootDir . '/vendor/autoload.php';
 
 use WebPParseAndConvert\WebPParseAndConvert;
 
-$converter = new WebPParseAndConvert(  
-   $content,  // HTML страницы
-   $rootDir,  // корень сайта
-// $options
-);  
+$converter = new WebPParseAndConvert($content, $rootDir);  
 
 $content = $converter->execute();
 
