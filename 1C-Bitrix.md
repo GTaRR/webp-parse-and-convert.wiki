@@ -1,6 +1,7 @@
 # Использование в 1С-Битрикс
 1. Проверяем включены ли GD и Imagick на сервере. На GD старых версий работает конвертирование только для jpg.
-2. В файле `init.php`, который находится по адресу `/bitrix/php_interface/init.php` или `/local/php_interface/init.php`
+2. Устанавливаем библиотеку через composer или без него.
+3. В файле `init.php`, который находится по адресу `/bitrix/php_interface/init.php` или `/local/php_interface/init.php`
 ```php
 // корень сайта
 $rootDir = $_SERVER['DOCUMENT_ROOT'];
