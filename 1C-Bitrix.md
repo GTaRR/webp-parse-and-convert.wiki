@@ -15,8 +15,9 @@ function convertToWebP(&$content)
 {
     // Проверка на то, что открываемая страница не в административной части сайта
     // 1С-Битрикс, до версии 14.0
-    // if(strpos('/bitrix/admin/', $APPLICATION->GetCurDir()))
-    //     return;
+    global $APPLICATION;
+    if(strpos($APPLICATION->GetCurDir(), '/bitrix/admin/'))
+        return;
 
     // 1С-Битрикс, начиная с версии 14.0 
     if(\Bitrix\Main\Context::getCurrent()->getRequest()->isAdminSection())
