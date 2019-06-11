@@ -13,7 +13,7 @@ AddEventHandler('main', 'OnEndBufferContent', 'convertToWebP');
 
 function convertToWebP(&$content)
 {
-    if(\Bitrix\Main\Context::getCurrent()->getRequest()->isAdminSection();)
+    if(\Bitrix\Main\Context::getCurrent()->getRequest()->isAdminSection())
         return;
 
     $rootDir = $_SERVER['DOCUMENT_ROOT']; // корень сайта
