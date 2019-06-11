@@ -13,6 +13,11 @@ AddEventHandler('main', 'OnEndBufferContent', 'convertToWebP');
 
 function convertToWebP(&$content)
 {
+    // 1С-Битрикс, до версии 14.0
+    if(substr('/bitrix/admin/', $APPLICATION->GetCurDir()))
+        return;
+
+    // 1С-Битрикс, начиная с версии 14.0 
     if(\Bitrix\Main\Context::getCurrent()->getRequest()->isAdminSection())
         return;
 
