@@ -4,7 +4,7 @@
 3. В файле `init.php`, который находится по адресу `/bitrix/php_interface/init.php` или `/local/php_interface/init.php`
 ```php
 // подключаем файл автозагрузки composer'a 
-require Main\Application::getDocumentRoot() . '/vendor/autoload.php';
+require \Bitrix\Main\Application::getDocumentRoot() . '/vendor/autoload.php';
 
 use WebPParseAndConvert\WebPParseAndConvert;
 
@@ -23,7 +23,7 @@ function convertToWebP(&$content)
     if(\Bitrix\Main\Context::getCurrent()->getRequest()->isAdminSection())
         return;
 
-    $rootDir = Main\Application::getDocumentRoot(); // корень сайта
+    $rootDir = \Bitrix\Main\Application::getDocumentRoot(); // корень сайта
 
     $converter = new WebPParseAndConvert($content, $rootDir);
     $content = $converter->execute();
