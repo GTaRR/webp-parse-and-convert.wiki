@@ -6,7 +6,7 @@
 var_dump(function_exists('imagewebp')); // bool(true) - можно
 ```
 2. Устанавливаем библиотеку через composer или без него.
-3. В файле `init.php`, который находится по адресу `/bitrix/php_interface/init.php` или `/local/php_interface/init.php`
+3. В файле `init.php`, который находится по адресу `/bitrix/php_interface/init.php` или `/local/php_interface/init.php` пишем следующее:
 ```php
 // подключаем файл автозагрузки composer'a 
 require \Bitrix\Main\Application::getDocumentRoot() . '/vendor/autoload.php';
