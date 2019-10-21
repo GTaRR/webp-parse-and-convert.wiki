@@ -13,7 +13,8 @@ AddEventHandler('main', 'OnEndBufferContent', 'convertToWebP');
 
 function convertToWebP(&$content)
 {
-    // Проверка на то, что открываемая страница не в административной части сайта
+    // Так как init.php срабатывает на всех страницах сайта нужна
+    // проверка на то, что открываемая страница не в административной части сайта
     // 1С-Битрикс, до версии 14.0
     global $APPLICATION;
     if(strpos($APPLICATION->GetCurDir(), '/bitrix/admin/'))
