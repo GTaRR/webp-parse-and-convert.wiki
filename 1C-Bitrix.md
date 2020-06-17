@@ -29,9 +29,7 @@ function convertToWebP(&$content)
     if(\Bitrix\Main\Context::getCurrent()->getRequest()->isAdminSection())
         return;
 
-    $rootDir = \Bitrix\Main\Application::getDocumentRoot(); // корень сайта
-
-    $converter = new WebPParseAndConvert($content, $rootDir);
+    $converter = new WebPParseAndConvert($content);
     $content = $converter->execute();
 }
 ```
