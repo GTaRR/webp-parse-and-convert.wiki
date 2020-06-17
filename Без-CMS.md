@@ -8,13 +8,11 @@ ob_start();
 // запись буфера в переменную и отключение буферизации вывода
 $content = ob_get_clean();
 
-$rootDir = $_SERVER['DOCUMENT_ROOT'];
-
-require $rootDir . '/vendor/autoload.php';
+require $_SERVER['DOCUMENT_ROOT'] . '/vendor/autoload.php';
 
 use WebPParseAndConvert\WebPParseAndConvert;
 
-$converter = new WebPParseAndConvert($content, $rootDir);  
+$converter = new WebPParseAndConvert($content);  
 
 $content = $converter->execute();
 
